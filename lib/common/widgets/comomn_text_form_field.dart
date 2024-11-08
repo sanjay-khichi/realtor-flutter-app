@@ -28,15 +28,15 @@ class CommonTextFormField extends StatelessWidget {
         hintText: hintText,
         hintStyle: textStyle_16_400_D3D3D3,
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(8.0),
+          borderRadius: BorderRadius.circular(4.0),
           borderSide: BorderSide(color: AppColors.textFieldBorderColor_333333, width: 0.5),
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(8.0),
+          borderRadius: BorderRadius.circular(4.0),
           borderSide: BorderSide(color: AppColors.textFieldBorderColor_333333, width: 0.5),
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(8.0),
+          borderRadius: BorderRadius.circular(4.0),
           borderSide: BorderSide(color: AppColors.primaryColor, width: 0.5),
         ),
         prefixIcon: prefixWidget,

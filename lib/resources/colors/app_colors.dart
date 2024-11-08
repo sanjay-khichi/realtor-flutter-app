@@ -6,4 +6,5 @@ class AppColors{
 
 
   static const Color textFieldBorderColor_333333=Color(0xFF333333);
+  static const Color color_333333=Color(0xFF333333);
 }

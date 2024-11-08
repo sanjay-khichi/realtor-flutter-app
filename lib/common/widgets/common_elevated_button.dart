@@ -15,7 +15,7 @@ class CommonElevatedButton extends StatelessWidget {
         maximumSize: Size(350, 50),
         backgroundColor: AppColors.primaryColor,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8.0),
+          borderRadius: BorderRadius.circular(4.0),
         ),
         padding: EdgeInsets.symmetric(horizontal: 20.0, vertical: 12.0),
       ),

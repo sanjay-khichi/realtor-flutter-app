@@ -32,65 +32,96 @@ class _LoginPageState extends State<LoginPage> {
     return ChangeNotifierProvider<LoginViewModel>(
       create: (context) => loginViewModel,
       child: ResponsiveAppLayout(
-        mobileView: Scaffold(
-          body: Padding(
-            padding: const EdgeInsets.all(18.0),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                SizedBox(height: MediaQuery.of(context).size.height * 0.05),
-                Image.asset(PngImages.login_logo),
-                CommonTextFormField(
-                    controller: loginViewModel.userNameController,
-                    hintText: AppStrings.userNameEmail,
-                    isValidate: true,
-                    prefixWidget:
-                        SizedBox(height: 24, width: 24, child: SvgPicture.asset(AppSvgImage.person))),
-                12.hs,
-                CommonTextFormField(
-                    controller: loginViewModel.userNameController,
-                    hintText: AppStrings.password,
-                    isValidate: true,
-                    prefixWidget: SizedBox(height: 24, width: 24, child: SvgPicture.asset(AppSvgImage.lock))),
-                4.hs,
-                Align(
-                  alignment: Alignment.bottomRight,
-                  child: InkWell(
-                      onTap: () {},
-                      child: Text(
-                        AppStrings.forgotPassword,
-                        style: textStyle_12_400_333333.copyWith(
-                          decoration: TextDecoration.underline,
-                        ),
-                      )),
+        mobileView: GestureDetector(
+          onTap: () => FocusScope.of(context).requestFocus(FocusNode()),
+          child: Scaffold(
+            resizeToAvoidBottomInset: true,
+            body: Padding(
+              padding: const EdgeInsets.all(18.0),
+              child: SingleChildScrollView(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    SizedBox(height: MediaQuery.of(context).size.height * 0.05),
+                    Image.asset(PngImages.login_logo),
+                    CommonTextFormField(
+                        controller: loginViewModel.userNameController,
+                        hintText: AppStrings.userNameEmail,
+                        isValidate: true,
+                        prefixWidget: Padding(
+                            padding: EdgeInsets.symmetric(horizontal: 18, vertical: 0),
+                            child: SvgPicture.asset(AppSvgImage.person))),
+                    12.hs,
+                    CommonTextFormField(
+                        controller: loginViewModel.userNameController,
+                        hintText: AppStrings.password,
+                        isValidate: true,
+                        suffixWidget: InkWell(
+                            onTap: () {},
+                            child: Padding(
+                              padding: const EdgeInsets.all(12.0),
+                              child: SvgPicture.asset(AppSvgImage.eye),
+                            )),
+                        prefixWidget: Padding(
+                            padding: EdgeInsets.symmetric(horizontal: 18, vertical: 0),
+                            child: SvgPicture.asset(AppSvgImage.lock))),
+                    4.hs,
+                    Align(
+                      alignment: Alignment.bottomRight,
+                      child: InkWell(
+                          onTap: () {},
+                          child: Text(
+                            AppStrings.forgotPassword,
+                            style: textStyle_12_400_333333.copyWith(
+                              decoration: TextDecoration.underline,
+                            ),
+                          )),
+                    ),
+                    18.hs,
+                    CommonElevatedButton(
+                      onPressed: () {},
+                      btnText: AppStrings.login,
+                    ),
+                    8.hs,
+                    CommonOutlinedButton(
+                      onPressed: () {},
+                      btnText: AppStrings.signInWithGoogle,
+                      childWidget: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Image.asset(PngImages.google, width: 18, height: 18),
+                          6.ws,
+                          Text(AppStrings.signInWithGoogle, style: outLinedButtonTextStyle_16_700_black),
+                        ],
+                      ),
+                    ),
+                    8.hs,
+                    CommonOutlinedButton(
+                      onPressed: () {},
+                      btnText: AppStrings.signInWithApple,
+                      childWidget: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Image.asset(PngImages.apple, width: 18, height: 18),
+                          6.ws,
+                          Text(AppStrings.signInWithApple, style: outLinedButtonTextStyle_16_700_black),
+                        ],
+                      ),
+                    ),
+                    22.hs,
+                    Center(
+                      child: InkWell(
+                          onTap: () {},
+                          child: Text(
+                            AppStrings.notHaveAccount,
+                            style: txtButtonTextStyle_16_400_B2581F.copyWith(
+                              decoration: TextDecoration.underline,
+                            ),
+                          )),
+                    ),
+                  ],
                 ),
-                18.hs,
-                CommonElevatedButton(
-                  onPressed: () {},
-                  btnText: AppStrings.login,
-                ),
-                8.hs,
-                CommonOutlinedButton(
-                  onPressed: () {},
-                  btnText: AppStrings.signInWithGoogle,
-                ),
-                8.hs,
-                CommonOutlinedButton(
-                  onPressed: () {},
-                  btnText: AppStrings.signInWithApple,
-                ),
-                22.hs,
-                Center(
-                  child: InkWell(
-                      onTap: () {},
-                      child: Text(
-                        AppStrings.notHaveAccount,
-                        style: txtButtonTextStyle_16_400_B2581F.copyWith(
-                          decoration: TextDecoration.underline,
-                        ),
-                      )),
-                ),
-              ],
+              ),
             ),
           ),
         ),

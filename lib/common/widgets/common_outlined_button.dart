@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:realtordirectory/resources/colors/app_colors.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
 
 class CommonOutlinedButton extends StatelessWidget {
@@ -11,11 +12,12 @@ class CommonOutlinedButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return OutlinedButton(
       onPressed: onPressed,
-      style: ElevatedButton.styleFrom(
+      style: OutlinedButton.styleFrom(
         maximumSize: Size(350, 50),
+        side: BorderSide(color: AppColors.color_333333, width: 0.3),
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8.0),
-        ),
+            borderRadius: BorderRadius.circular(4.0),
+            side: BorderSide(color: AppColors.color_333333, width: 0.3)),
         padding: EdgeInsets.symmetric(horizontal: 20.0, vertical: 12.0),
       ),
       child: childWidget ?? Text(btnText, style: outLinedButtonTextStyle_16_700_black),
