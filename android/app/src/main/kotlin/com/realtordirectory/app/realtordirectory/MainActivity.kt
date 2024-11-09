@@ -1,4 +1,4 @@
-package com.realtordirectory.app.realtordirectory
+package com.realtordirectory.app
 
 import io.flutter.embedding.android.FlutterActivity
 

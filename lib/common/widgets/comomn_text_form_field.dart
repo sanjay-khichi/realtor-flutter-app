@@ -9,6 +9,7 @@ class CommonTextFormField extends StatelessWidget {
   final Widget? prefixWidget;
   final Widget? suffixWidget;
   final bool? isValidate;
+  final bool? obSecureText;
   final String? Function(String?)? validator;
   CommonTextFormField(
       {super.key,
@@ -18,11 +19,14 @@ class CommonTextFormField extends StatelessWidget {
       this.prefixWidget,
       this.suffixWidget,
       this.validator,
+      this.obSecureText=false,
       this.isValidate = false});
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      controller: controller,
+      obscureText: obSecureText!,
       decoration: InputDecoration(
         labelText: labelText,
         hintText: hintText,
@@ -43,7 +47,7 @@ class CommonTextFormField extends StatelessWidget {
         suffixIcon: suffixWidget,
       ),
       validator: (value) {
-        if (isValidate!) {
+        if (!isValidate!) {
           return null;
         } else {
           if (validator == null) {
