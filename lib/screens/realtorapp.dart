@@ -1,19 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:realtordirectory/screens/login/view/page_login.dart';
-
+import 'package:realtordirectory/constant/app_routes/routes.dart';
+final AppRouter appRouter = AppRouter();
 class RealTorApp extends StatelessWidget {
-  const RealTorApp({super.key});
+   RealTorApp({super.key});
+
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
+
       debugShowCheckedModeBanner: false,
       title: 'Real Tor',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home:  LoginPage(),
+      routerDelegate: appRouter.router.routerDelegate,
+      routeInformationParser:appRouter.router.routeInformationParser ,
+      routeInformationProvider:appRouter.router.routeInformationProvider ,
     );
   }
 }
