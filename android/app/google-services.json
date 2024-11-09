@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "739615393473",
+    "project_id": "realtorapp-dd998",
+    "storage_bucket": "realtorapp-dd998.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739615393473:android:95c03c8b68bd1d947fb640",
+        "android_client_info": {
+          "package_name": "com.realtordirectory.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "739615393473-rc2j82udlilr68njbruc92ajd80ej734.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.realtordirectory.app",
+            "certificate_hash": "3cdef452fa8a3fe089874fbee3d0c57f87e164fa"
+          }
+        },
+        {
+          "client_id": "739615393473-cc0v8b1mdfv8g7lbgs51se82oobfdjg8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChV2g5xt9cQ9uqbDfxERQ06lyhGSBGQ8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "739615393473-cc0v8b1mdfv8g7lbgs51se82oobfdjg8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "739615393473-glbaiap1pf9n9j05eeogv0dn1p6cmm26.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.realtordirectory.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -4,6 +4,13 @@ import 'package:realtordirectory/resources/colors/text_colors.dart';
 
 
 /// Font Size 12
+TextStyle get textStyle_8_700_333333 => TextStyle(
+  fontWeight: FontWeight.w700,
+  fontSize: 10,
+  color: TextColors.color_333333
+
+);
+
 TextStyle get textStyle_12_400_333333 => TextStyle(
   fontWeight: FontWeight.w400,
   fontSize: 12,
