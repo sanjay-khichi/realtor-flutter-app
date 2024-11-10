@@ -1,23 +1,28 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:realtordirectory/constant/app_routes/routes.dart';
-final AppRouter appRouter = AppRouter();
-class RealTorApp extends StatelessWidget {
-   RealTorApp({super.key});
+import 'package:realtordirectory/helpers/provider_list.dart';
 
+final AppRouter appRouter = AppRouter();
+
+class RealTorApp extends StatelessWidget {
+  RealTorApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(
-
-      debugShowCheckedModeBanner: false,
-      title: 'Real Tor',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
+    return MultiProvider(
+      providers: providers,
+      child: MaterialApp.router(
+        debugShowCheckedModeBanner: false,
+        title: 'Real Tor',
+        theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+          useMaterial3: true,
+        ),
+        routerDelegate: appRouter.router.routerDelegate,
+        routeInformationParser: appRouter.router.routeInformationParser,
+        routeInformationProvider: appRouter.router.routeInformationProvider,
       ),
-      routerDelegate: appRouter.router.routerDelegate,
-      routeInformationParser:appRouter.router.routeInformationParser ,
-      routeInformationProvider:appRouter.router.routeInformationProvider ,
     );
   }
 }

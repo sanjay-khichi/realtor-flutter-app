@@ -15,7 +15,7 @@ class CommonAppBar extends StatelessWidget {
       children: [
         leading ??
             InkWell(
-              child: Image.asset(PngImages.backArrow),
+              child: Icon(Icons.arrow_back_ios,size: 18),
               onTap: () {
                 Navigator.pop(context);
               },
