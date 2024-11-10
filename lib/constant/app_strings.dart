@@ -27,7 +27,7 @@ class AppStrings {
   static const String address = 'Address';
   static const String setNewPassword = 'Set New Password';
   static const String createANewPassword= 'Create a new password. Your password must be alphanumeric.';
-  static const String minimumOfCharacters= 'Minimum of 8 characters. Maximum of 12 characters.';
+  static const String minimumOfCharacters= 'Minimum of 8 characters. Maximum of 12\ncharacters.';
   static const String newPassword= 'New Password';
   static const String confirmNewPassword= 'Confirm New Password';
   static const String youHaveSuccessfullyCreatedAnAccount= 'You have successfully created an account!';

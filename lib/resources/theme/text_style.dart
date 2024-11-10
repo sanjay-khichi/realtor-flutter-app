@@ -49,3 +49,11 @@ TextStyle get txtButtonTextStyle_16_400_B2581F => TextStyle(
     fontSize: 16,
     color: TextColors.color_B2581F
 );
+
+
+TextStyle get textStyle_24_700_333333 => TextStyle(
+    fontWeight: FontWeight.w700,
+    fontSize: 24,
+    color: TextColors.color_333333
+
+);
