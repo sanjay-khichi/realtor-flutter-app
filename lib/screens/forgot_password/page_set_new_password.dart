@@ -3,7 +3,6 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:realtordirectory/common/widgets/common_app_bar.dart';
-import 'package:realtordirectory/common/widgets/common_drpop_down.dart';
 import 'package:realtordirectory/common/widgets/common_elevated_button.dart';
 import 'package:realtordirectory/common/widgets/common_responsive_app_layout.dart';
 import 'package:realtordirectory/common/widgets/comomn_text_form_field.dart';
@@ -15,7 +14,6 @@ import 'package:realtordirectory/resources/images/app_png_images.dart';
 import 'package:realtordirectory/resources/images/app_svg_images.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
 import 'package:realtordirectory/screens/forgot_password/view_model-forgot_password.dart';
-import 'package:realtordirectory/screens/sign_up/view_model/view_model_signup.dart';
 
 class SetNewPasswordPage extends StatefulWidget {
   const SetNewPasswordPage({super.key});

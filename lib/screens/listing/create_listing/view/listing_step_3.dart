@@ -40,7 +40,7 @@ class _ListingStep3State extends State<ListingStep3> {
                         "Share your story and let potential clients get to know you better! This is your opportunity to highlight your background, experience and makes you unique as a realtor.",
                         style: textStyle_14_400_333333),
                     CommonMultiLineTextFormField(
-                      controller: viewModel.firstNameController,
+                      controller: viewModel.aboutMeController,
                       isValidate: true,
                     ),
                     12.hs,
@@ -51,7 +51,7 @@ class _ListingStep3State extends State<ListingStep3> {
                         style: textStyle_14_400_333333),
                     12.hs,
                     CommonTextFormField(
-                      controller: viewModel.lastNameController,
+                      controller: viewModel.currentBrokrageController,
                       isValidate: true,
                     ),
                     12.hs,
@@ -65,7 +65,7 @@ class _ListingStep3State extends State<ListingStep3> {
                       labelText: 'Realtor Since',
                       hintText: '2024',
                       errorMsg: "year",
-                      controller: viewModel.lastNameController,
+                      controller: viewModel.professonalExperinceController,
                       isValidate: true,
                     ),
                     12.hs,
@@ -78,7 +78,7 @@ class _ListingStep3State extends State<ListingStep3> {
                     CommonTextFormField(
                       labelText: 'Area 1',
                       hintText: 'Enter City/Town/Neighborhood',
-                      controller: viewModel.lastNameController,
+                      controller: viewModel.areaOneController,
                       isValidate: true,
                       isItalic: true,
                     ),
@@ -88,7 +88,7 @@ class _ListingStep3State extends State<ListingStep3> {
                     CommonTextFormField(
                       labelText: 'Area 2',
                       hintText: 'Enter City/Town/Neighborhood',
-                      controller: viewModel.lastNameController,
+                      controller: viewModel.areaTwoController,
                       isValidate: true,
                       isItalic: true,
                     ),
@@ -96,7 +96,7 @@ class _ListingStep3State extends State<ListingStep3> {
                     CommonTextFormField(
                       labelText: 'Area 3',
                       hintText: 'Enter City/Town/Neighborhood',
-                      controller: viewModel.lastNameController,
+                      controller: viewModel.areaThreeController,
                       isValidate: true,
                       isItalic: true,
                     ),

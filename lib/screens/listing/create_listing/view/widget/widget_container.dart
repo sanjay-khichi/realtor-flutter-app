@@ -41,14 +41,16 @@ class DottedContainer extends StatelessWidget {
 
 class ContainerBGColor extends StatelessWidget {
   final Widget child;
-  ContainerBGColor({required this.child});
+  final Color? bgColor;
+  final EdgeInsetsGeometry? padding;
+  ContainerBGColor({required this.child,this.bgColor,this.padding});
   @override
   Widget build(BuildContext context) {
     return Container(
       alignment: Alignment.center,
-      padding: const EdgeInsets.all(16.0),
+      padding: padding??const EdgeInsets.all(16.0),
       decoration: BoxDecoration(
-        color: const Color(0xFFF5F5F5),
+        color:bgColor?? const Color(0xFFF5F5F5),
         borderRadius: BorderRadius.circular(4.0),
       ),
       child: child,

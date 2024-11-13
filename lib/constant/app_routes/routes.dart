@@ -1,5 +1,4 @@
 import 'package:go_router/go_router.dart';
-import 'package:realtordirectory/constant/app_routes/app_route_name.dart';
 import 'package:realtordirectory/screens/forgot_password/page_forgot_password.dart';
 import 'package:realtordirectory/screens/forgot_password/page_forgot_password_verification_code.dart';
 import 'package:realtordirectory/screens/forgot_password/page_set_new_password.dart';
@@ -7,6 +6,8 @@ import 'package:realtordirectory/screens/listing/create_listing/view/listing_ste
 import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_2.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_3.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_4.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_5.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_6.dart';
 import 'package:realtordirectory/screens/login/view/auth_checker.dart';
 import 'package:realtordirectory/screens/sign_up/view/create_account_step_2.dart';
 import 'package:realtordirectory/screens/sign_up/view/page_create_account_form.dart';
@@ -28,6 +29,8 @@ class AppRouteName {
   static const String LISTING_STEP_2 = '/LISTING_STEP_2';
   static const String LISTING_STEP_3 = '/LISTING_STEP_3';
   static const String LISTING_STEP_4 = '/LISTING_STEP_4';
+  static const String LISTING_STEP_5 = '/LISTING_STEP_5';
+  static const String LISTING_STEP_6 = '/LISTING_STEP_6';
 }
 
 class AppRouter {
@@ -98,6 +101,18 @@ class AppRouter {
             path: AppRouteName.LISTING_STEP_4,
             builder: (context, state) {
               return ListingStep4();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_5,
+            builder: (context, state) {
+              return ListingStep5();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_6,
+            builder: (context, state) {
+              return ListingStep6();
             },
           ),
         ]);

@@ -8,13 +8,11 @@ import 'package:realtordirectory/common/widgets/common_elevated_button.dart';
 import 'package:realtordirectory/common/widgets/common_outlined_button.dart';
 import 'package:realtordirectory/common/widgets/common_responsive_app_layout.dart';
 import 'package:realtordirectory/common/widgets/comomn_text_form_field.dart';
-import 'package:realtordirectory/constant/app_routes/app_route_name.dart';
 import 'package:realtordirectory/constant/app_routes/routes.dart';
 import 'package:realtordirectory/constant/app_strings.dart';
 import 'package:realtordirectory/constant/extentions.dart';
 import 'package:realtordirectory/resources/images/app_png_images.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
-import 'package:realtordirectory/screens/sign_up/view/page_verify_account.dart';
 import 'package:realtordirectory/screens/sign_up/view_model/view_model_signup.dart';
 
 class SignUpPage extends StatefulWidget {

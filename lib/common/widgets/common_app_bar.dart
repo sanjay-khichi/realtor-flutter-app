@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:realtordirectory/resources/images/app_png_images.dart';
 
 class CommonAppBar extends StatelessWidget {
   final Widget? leading;
