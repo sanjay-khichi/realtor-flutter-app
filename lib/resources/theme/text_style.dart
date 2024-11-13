@@ -57,3 +57,30 @@ TextStyle get textStyle_24_700_333333 => TextStyle(
     color: TextColors.color_333333
 
 );
+
+TextStyle get textStyle_20_700_333333 => TextStyle(
+    fontWeight: FontWeight.w700,
+    fontSize: 20,
+    color: TextColors.color_333333
+
+);
+
+
+TextStyle get textStyle_20_700_B2581F => TextStyle(
+    fontWeight: FontWeight.w700,
+    fontSize: 20,
+    color: TextColors.color_B2581F
+
+);
+TextStyle get textStyle_14_400_333333 => TextStyle(
+    fontWeight: FontWeight.w400,
+    fontSize: 14,
+    color: TextColors.color_333333
+
+);
+TextStyle get textStyle_16_700_333333 => TextStyle(
+    fontWeight: FontWeight.w700,
+    fontSize: 16,
+    color: TextColors.color_333333
+
+);
