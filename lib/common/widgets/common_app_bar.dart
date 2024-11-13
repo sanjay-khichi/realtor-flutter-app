@@ -6,7 +6,7 @@ class CommonAppBar extends StatelessWidget {
   final Widget? center;
   final Widget? trailing;
   final MainAxisAlignment? mainAxisAlignment;
-  const CommonAppBar({super.key, this.leading, this.center, this.trailing, this.mainAxisAlignment});
+  const  CommonAppBar({super.key, this.leading, this.center, this.trailing, this.mainAxisAlignment});
 
   @override
   Widget build(BuildContext context) {

@@ -11,6 +11,7 @@ class AppSvgImage{
   static const String favorite='$_svgPath/favorite.svg';
   static const String discover='$_svgPath/discover.svg';
   static const String success='$_svgPath/success.svg';
+  static const String upload='$_svgPath/upload.svg';
 
 
 }

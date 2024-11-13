@@ -3,6 +3,10 @@ import 'package:realtordirectory/constant/app_routes/app_route_name.dart';
 import 'package:realtordirectory/screens/forgot_password/page_forgot_password.dart';
 import 'package:realtordirectory/screens/forgot_password/page_forgot_password_verification_code.dart';
 import 'package:realtordirectory/screens/forgot_password/page_set_new_password.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_1.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_2.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_3.dart';
+import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_4.dart';
 import 'package:realtordirectory/screens/login/view/auth_checker.dart';
 import 'package:realtordirectory/screens/sign_up/view/create_account_step_2.dart';
 import 'package:realtordirectory/screens/sign_up/view/page_create_account_form.dart';
@@ -20,6 +24,10 @@ class AppRouteName {
   static const String CREATE_ACCOUNT = '/CREATE_ACCOUNT';
   static const String CREATE_ACCOUNT_PAGE_2 = '/CREATE_ACCOUNT_PAGE_2';
   static const String SET_NEW_PASSWORD = '/SET_NEW_PASSWORD';
+  static const String LISTING_STEP_1 = '/LISTING_STEP_1';
+  static const String LISTING_STEP_2 = '/LISTING_STEP_2';
+  static const String LISTING_STEP_3 = '/LISTING_STEP_3';
+  static const String LISTING_STEP_4 = '/LISTING_STEP_4';
 }
 
 class AppRouter {
@@ -66,6 +74,30 @@ class AppRouter {
             path: AppRouteName.FORGOT_PASSWORD_VERIFICATION,
             builder: (context, state) {
               return ForgotPasswordVerificationCodePage();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_1,
+            builder: (context, state) {
+              return ListingStep1();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_2,
+            builder: (context, state) {
+              return ListingStep2();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_3,
+            builder: (context, state) {
+              return ListingStep3();
+            },
+          ),
+          GoRoute(
+            path: AppRouteName.LISTING_STEP_4,
+            builder: (context, state) {
+              return ListingStep4();
             },
           ),
         ]);

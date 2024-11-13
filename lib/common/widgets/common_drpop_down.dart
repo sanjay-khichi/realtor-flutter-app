@@ -42,7 +42,7 @@ class CommonDropdownFormField<T> extends StatelessWidget {
               .toList(),
           decoration: InputDecoration(
             hintText: hintText,
-            hintStyle: textStyle_16_400_D3D3D3,
+            hintStyle: textStyle_16_400_D3D3D3.copyWith(fontStyle: FontStyle.italic),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(4.0),
               borderSide: BorderSide(color: AppColors.textFieldBorderColor_333333, width: 0.5),
