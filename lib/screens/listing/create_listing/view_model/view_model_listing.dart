@@ -1,10 +1,10 @@
-
 import 'package:flutter/material.dart';
+import 'package:realtordirectory/common/widgets/common_radio_button_list.dart';
 
-class ListingViewModel extends ChangeNotifier{
+class ListingViewModel extends ChangeNotifier {
   /// Step One
-  TextEditingController firstNameController= TextEditingController();
-  TextEditingController lastNameController= TextEditingController();
+  TextEditingController firstNameController = TextEditingController();
+  TextEditingController lastNameController = TextEditingController();
   TextEditingController tagLineController = TextEditingController();
 
   /// Step Two
@@ -17,11 +17,48 @@ class ListingViewModel extends ChangeNotifier{
   TextEditingController facebookController = TextEditingController();
 
 
-  bool isSwitchOfStep1On=true;
+  /// Step Three
+  TextEditingController aboutMeController = TextEditingController();
+  TextEditingController currentBrokrageController = TextEditingController();
+  TextEditingController professonalExperinceController = TextEditingController();
+  TextEditingController areaOneController = TextEditingController();
+  TextEditingController areaTwoController = TextEditingController();
+  TextEditingController areaThreeController = TextEditingController();
 
-  void toggleStepOneSwitch(){
-    isSwitchOfStep1On =!isSwitchOfStep1On;
+
+
+  /// Step Six
+  TextEditingController additionalExplanationController = TextEditingController();
+  TextEditingController flatFeeController = TextEditingController();
+  TextEditingController additionalExplanationTwoController = TextEditingController();
+
+  /// Step Seven
+
+  /// Step Eight
+
+  bool isSwitchOfStep1On = true;
+
+  void toggleStepOneSwitch() {
+    isSwitchOfStep1On = !isSwitchOfStep1On;
     notifyListeners();
   }
-  List<String> stateList=['A','B',"C"];
+
+
+  ///
+  SelectedOption? agreementRadioButtonSelectOption;
+  SelectedOption? flatFeesRadioButtonSelectOption;
+
+
+
+
+  void onChangedAgreementRadioButtonSelectOption(SelectedOption selectOption){
+    agreementRadioButtonSelectOption=selectOption;
+    notifyListeners();
+  }
+
+  ///onChangedFlatFeesRadioButtonSelectOption
+  void onChangedFlatFeesRadioButtonSelectOption(SelectedOption selectOption){
+    flatFeesRadioButtonSelectOption=selectOption;
+    notifyListeners();
+  }
 }

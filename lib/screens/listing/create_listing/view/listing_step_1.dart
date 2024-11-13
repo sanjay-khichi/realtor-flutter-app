@@ -13,6 +13,7 @@ import 'package:realtordirectory/constant/extentions.dart';
 import 'package:realtordirectory/resources/colors/app_colors.dart';
 import 'package:realtordirectory/resources/images/app_svg_images.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
+import 'package:realtordirectory/screens/listing/create_listing/create_listing_constant_label.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/widget/widget_container.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/widget/widget_listing_appbar.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view_model/view_model_listing.dart';
@@ -107,7 +108,7 @@ class _ListingStep1State extends State<ListingStep1> {
                     Text('State', style: textStyle_20_700_333333),
                     Text('Select a State where this listing will be shown.', style: textStyle_14_400_333333),
                     12.hs,
-                    CommonDropdownFormField(items: viewModel.stateList, hintText: 'Select State'),
+                    CommonDropdownFormField(items: CreateListingConstantLabel.stateList, hintText: 'Select State'),
                     12.hs,
                     Text('Tagline', style: textStyle_16_700_333333),
                     Text(

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:realtordirectory/common/widgets/common_success_page.dart';
 import 'package:realtordirectory/constant/extentions.dart';
 import 'package:realtordirectory/resources/colors/app_colors.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
@@ -7,8 +6,10 @@ import 'package:realtordirectory/resources/theme/text_style.dart';
 class ChoiceChipBuilderWidget extends StatefulWidget {
   final Function(List<String>) onSelectionChanged;
   final List<String> options;
+  final bool? isExpanded;
+  final Color? choiceChipBGCOLOR;
 
-  ChoiceChipBuilderWidget({required this.onSelectionChanged, required this.options});
+  ChoiceChipBuilderWidget({required this.onSelectionChanged, required this.options,this.isExpanded=false,this.choiceChipBGCOLOR});
 
   @override
   _ChoiceChipBuilderWidgetState createState() => _ChoiceChipBuilderWidgetState();
@@ -26,7 +27,7 @@ class _ChoiceChipBuilderWidgetState extends State<ChoiceChipBuilderWidget> {
         return Container(
           padding: const EdgeInsets.symmetric(horizontal: 8.0, vertical: 6.0), // Adjusted padding
           decoration: BoxDecoration(
-            color: Colors.white,
+            color:widget.choiceChipBGCOLOR ?? Colors.white,
             borderRadius: BorderRadius.circular(8.0),
           ),
           child: Row(
@@ -54,7 +55,7 @@ class _ChoiceChipBuilderWidgetState extends State<ChoiceChipBuilderWidget> {
                 ),
               ),
               4.ws,
-              Text(option,style: textStyle_14_400_333333),
+              widget.isExpanded!? Expanded(child: Text(option,style: textStyle_14_400_333333)): Flexible(child: Text(option,style: textStyle_14_400_333333)),
             ],
           ),
         );
