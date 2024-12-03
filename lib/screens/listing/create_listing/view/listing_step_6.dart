@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:realtordirectory/common/widgets/common_elevated_button.dart';
 import 'package:realtordirectory/common/widgets/common_outlined_button.dart';
 import 'package:realtordirectory/common/widgets/common_radio_button_list.dart';
 import 'package:realtordirectory/common/widgets/common_responsive_app_layout.dart';
 import 'package:realtordirectory/common/widgets/comomn_text_form_field.dart';
-import 'package:realtordirectory/constant/app_routes/routes.dart';
 import 'package:realtordirectory/constant/extentions.dart';
 import 'package:realtordirectory/resources/theme/text_style.dart';
 import 'package:realtordirectory/screens/listing/create_listing/create_listing_constant_label.dart';

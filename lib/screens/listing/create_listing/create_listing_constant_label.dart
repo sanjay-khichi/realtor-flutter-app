@@ -132,4 +132,75 @@ class CreateListingConstantLabel {
     'Seller Pays Cost',
     'Service is Free'
   ];
+
+  /// Step 7
+
+  static final List<String> mentoringBuyersRadioList = [
+    "Very Interested: I love mentoring clients! I’m committed to helping with credit repair, financial planning, and more to get them ready for their dream home.",
+    "Not Interested: I prefer to work only with fully qualified clients and am not looking to provide mentorship at this time."
+  ];
+
+  static final List<String> languageList = [
+    'Greek',
+    'Spanish',
+    'Vietnamese',
+    'Tagalog',
+    'French',
+    'Portuguese',
+    'Chinese (Mandarin or Cantonese)',
+    'Japanese',
+    'German',
+    'Arabic',
+    'Russian',
+    'Italian',
+    'Hindi',
+    'Urdu',
+    'Polish',
+    'Gujarati',
+    'Persian (Farsi)',
+    'Other'
+  ];
+
+  /// Step 8
+  static final List<String> pearkRadioButtonList =[
+    'The Perks that I offer are',
+    'No specific perks, but I deliver top-notch service every time.',
+    'No extra perks, just exceptional service from start to finish.',
+    'No special perks, but I promise a seamless and enjoyable experience.',
+    'No perks to mention, but my focus is entirely on your success.'
+  ];
+
+
+  static final List<String> pearkOfferCheckBoxList =[
+'Home Cleaning Service',
+    'Cashback',
+    'Personalized Welcome Basket',
+    'Dinner at a Local Restaurant',
+    'Tickets to Local Events or Concerts',
+    'Home Warranty',
+    'It’s a Surprise!',
+    'Moving Service Credit',
+    'Interior Design Consultation',
+    'Landscaping Service',
+    'Smart Home Devices',
+    'Museum Passes',
+    'Gym Membership',
+    'Home Improvement Gift Card',
+    'Customized Home Maintenance Kit',
+    'Wine or Gourmet Food Basket',
+    'Spa Day Gift Certificate',
+    'Pet Sitting or Dog Walking Services',
+    'Personalized Housewarming Party',
+    'Subscription Box (e.g., wine, food, books)',
+    'Gift Card to a Local Coffee Shop or Bakery',
+    'Family Photoshoot Session'
+  ];
+
+  static final List<String> postTransactionClientRadioButton =[
+    'Quick Close: I focus on getting the deal done, with no follow-up after closing.',
+    'Friendly Check-in: I’ll check in about a month later to make sure everything’s settled.',
+    'On-Call Helper: I’m here for any questions or support, but I won’t initiate contact.',
+    'Periodic Pal: I’ll touch base occasionally to see how things are going.',
+    'Forever Friend: I love building lasting relationships and am open to forming a friendship, staying connected well beyond the transaction.'
+  ];
 }
