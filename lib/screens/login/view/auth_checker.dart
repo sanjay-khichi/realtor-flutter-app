@@ -2,6 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:realtordirectory/helpers/utils.dart';
 import 'package:realtordirectory/screens/dashboard/views/dashboard_view.dart';
+import 'package:realtordirectory/screens/dashboard/views/widget/listing_card.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_7.dart';
 import 'package:realtordirectory/screens/listing/create_listing/view/listing_step_8.dart';
 import 'package:realtordirectory/screens/login/view/page_login.dart';
@@ -23,7 +24,7 @@ class AuthChecker extends StatelessWidget {
           return DashboardView();
         } else {
           return //ListingStep5();
-            ListingStep8();
+            //ListingCardView();
           LoginPage();
         }
       },

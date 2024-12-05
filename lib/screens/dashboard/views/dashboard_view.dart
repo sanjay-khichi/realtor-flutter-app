@@ -1,3 +1,4 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
@@ -22,7 +23,15 @@ class _DashboardViewState extends State<DashboardView> {
   @override
   void initState() {
     dashBoardViewModel = DashBoardViewModel();
+    fetchFTocken();
     super.initState();
+  }
+
+  fetchFTocken()async{
+    final token= await FirebaseAuth.instance.currentUser?.getIdToken();
+    print("====================start===============");
+    print(token);
+    print("====================end===============");
   }
 
   @override

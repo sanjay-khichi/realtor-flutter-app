@@ -1,72 +1,50 @@
 import 'package:dio/dio.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart';
 
-class DioClient {
-  late Dio _dio;
-  String? _accessToken = 'INITIAL_ACCESS_TOKEN';
-  String? _refreshToken = 'INITIAL_REFRESH_TOKEN';
-  final String _BASE_URL = 'https://postman-rest-api-learner.glitch.me/';
-  DioClient() {
-    _dio = Dio(BaseOptions(
-      baseUrl: _BASE_URL,
-      connectTimeout: const Duration(seconds: 30),
-      receiveTimeout: const Duration(seconds: 30),
-    ));
 
-    _dio.interceptors.add(InterceptorsWrapper(
-      onRequest: (options, handler) {
-        // Add the Authorization header to each request
-        if (_accessToken != null) {
-          options.headers['Authorization'] = 'Bearer $_accessToken';
-        }
-        print('Request: ${options.method} ${options.uri}');
-        handler.next(options); // Continue the request
-      },
-      onResponse: (response, handler) {
-        // Handle response
-        print('Response: ${response.statusCode} - ${response.data}');
-        handler.next(response); // Continue the response
-      },
-      onError: (DioException error, handler) async {
-        // Handle errors
-        if (error.response?.statusCode == 401) {
-          // Token expired, try to refresh it
-          final isRefreshed = await _refreshAccessToken();
-          if (isRefreshed) {
-            // Retry the failed request
-            final options = error.requestOptions;
-            options.headers['Authorization'] = 'Bearer $_accessToken';
-            try {
-              final response = await _dio.fetch(options);
-              return handler.resolve(response); // Retry succeeded
-            } catch (e) {
-              print('Retry failed: $e');
-              return handler.next(error); // Retry failed, pass the error
-            }
-          }
-        }
-        print('Error: ${error.message}');
-        handler.next(error); // Continue with the error
-      },
-    ));
-  }
 
-  /// Method to refresh the access token
-  Future<bool> _refreshAccessToken() async {
-    try {
-      final response = await Dio().post(
-        'https://api.example.com/auth/refresh',
-        data: {'refresh_token': _refreshToken},
-      );
-      if (response.statusCode == 200) {
-        _accessToken = response.data['access_token'];
-        print('Token refreshed: $_accessToken');
-        return true;
-      }
-    } catch (e) {
-      print('Token refresh failed: $e');
-    }
-    return false; // Refresh failed
-  }
 
-  Dio get dio => _dio;
+late String _newAccessToken = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzAyMDA5MjU0LCJqdGkiOiIyODZhMTA5ZS00NjgzLTRhMGYtYmEyMC1hZjg2YWRiNWFhOTEiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiMTU1ODAwMGItYzU4ZS00Yzc0LTg0ZDgtN2Y2MTgyOGNiNjQ5IiwibmJmIjoxNzAyMDA5MjU0LCJleHAiOjE3MDIwMTI4NTQsImdyb3VwIjoiVVNFUiIsInNpZCI6IjE1NTgwMDBiLWM1OGUtNGM3NC04NGQ4LTdmNjE4MjhjYjY0OSIsInR5cCI6ImF0In0.9zXtp82j-BZMaCTjFFwzp4pIbjzlVq9xZuJGrB8IsdY";
+String get getNewAccessTokenValue =>_newAccessToken;
+set setNewAccessToken(String val){
+  _newAccessToken = val;
+
+}
+Future<Dio> getAppInterceptor() async{
+
+
+  final token= await FirebaseAuth.instance.currentUser?.getIdToken();
+  print("=====================token=============");
+  print(token);
+  var header = {
+    'authorization': token,
+    // 'accept': 'application/json'
+  };
+
+
+  Duration timeoutDuration = const Duration(milliseconds: 30000);
+  BaseOptions options = BaseOptions(
+    headers: header,
+  );
+
+
+  Dio dio = Dio(options);
+  //dio.interceptors.add(PrettyDioLogger());
+  dio.interceptors.add(InterceptorsWrapper(
+    onRequest: (RequestOptions options, handler) async {
+      return handler.next(options);
+    },
+    onResponse: (Response response, handler) async {
+      return handler.next(response);
+    },
+    onError: (e, handler) async {
+      e.requestOptions.headers.forEach((key, value) {
+
+      });
+      return handler.next(e);
+    },
+  ));
+
+  return dio;
 }
